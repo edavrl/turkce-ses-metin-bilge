@@ -1,0 +1,8 @@
+{
+  "model": "google/embeddinggemma-2",
+  "dataset": "FLEURS tr_tr test",
+  "n_pairs": 743,
+  "embedding_dim": 768,
+  "text_to_audio_recall_at_1": 0.4427994616419919,
+  "audio_to_text_recall_at_1": 0.4414535666218035
+}

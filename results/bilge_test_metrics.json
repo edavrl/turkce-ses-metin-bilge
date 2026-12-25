@@ -1,0 +1,18 @@
+{
+  "text_to_audio": {
+    "accuracy_top1_equals_precision_recall_micro_f1_at_1": 0.38896366083445494,
+    "recall_at_5": 0.9098250336473755,
+    "recall_at_10": 0.9542395693135935,
+    "mrr": 0.6190045449025895
+  },
+  "audio_to_text": {
+    "accuracy_top1_equals_precision_recall_micro_f1_at_1": 0.40511440107671604,
+    "recall_at_5": 0.9811574697173621,
+    "recall_at_10": 0.9932705248990579,
+    "mrr": 0.6567557380422019
+  },
+  "model": "Bilge-embedding-1B + Ridge space mapping",
+  "mapping_alpha": 0.1,
+  "test_pairs": 743,
+  "audio_encoder": "google/embeddinggemma-2 (frozen embeddings)"
+}

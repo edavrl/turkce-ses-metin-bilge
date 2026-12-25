@@ -1,0 +1,17 @@
+{
+  "model": "google/embeddinggemma-2",
+  "dataset": "FLEURS tr_tr test",
+  "n_pairs": 743,
+  "text_to_audio": {
+    "accuracy_top1_equals_precision_recall_micro_f1_at_1": 0.4427994616419919,
+    "recall_at_5": 0.9946164199192463,
+    "recall_at_10": 1.0,
+    "mrr": 0.6871483048131769
+  },
+  "audio_to_text": {
+    "accuracy_top1_equals_precision_recall_micro_f1_at_1": 0.41722745625841184,
+    "recall_at_5": 0.9986541049798116,
+    "recall_at_10": 1.0,
+    "mrr": 0.6760131598624196
+  }
+}
