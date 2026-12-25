@@ -44,16 +44,7 @@ Bilge'nin ses encoder'ı olmadığı için ses tarafında referans EmbeddingGemm
 
 ## Vektörleştirme ve Benzerlik
 
-Encoder'lar metin veya ses girdilerini sayısal embedding vektörlerine dönüştürür. Referans model metin ve sesi 768 boyutlu, Bilge metni 2048 boyutlu vektörlerle temsil etti.
-
-Benzerlik cosine benzerliğiyle ölçüldü:
-
-\[
-\operatorname{cosine}(x,y)=
-\frac{x \cdot y}{\|x\|\,\|y\|}
-\]
-
-Embedding'ler normalize edildi. Bilge dönüşümünün testte ürettiği metin vektörleri de cosine benzerliği hesaplanmadan önce yeniden normalize edildi.
+Encoder'lar metin veya ses girdilerini sayısal embedding vektörlerine dönüştürür. Referans model metin ve sesi 768 boyutlu, Bilge metni 2048 boyutlu vektörlerle temsil etti. Benzerlik cosine benzerliğiyle ölçüldü. Embedding'ler normalize edildi. Bilge dönüşümünün testte ürettiği metin vektörleri de cosine benzerliği hesaplanmadan önce yeniden normalize edildi.
 
 EmbeddingGemma 2 metin girdilerinde `SearchQuery`, Bilge'de `query` promptu kullanıldı. Ses girdilerine prompt eklenmedi. Deney Google Colab T4 GPU üzerinde yürütüldü; EmbeddingGemma 2 BF16 ile çalıştırıldı.
 
